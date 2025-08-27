@@ -29,4 +29,4 @@ It covers **String** and **List** based problems with explanations, input/output
 ---
 ### Tools
 1. VScode.
-2. Chatgpt for generating logical for practicing.
+2. Chatgpt for generating logical Questions for practicing.
