@@ -29,6 +29,3 @@ It covers **String** and **List** based problems with explanations, input/output
 ---
 ##Tools
 VScode
-
-input_str = "programming is cool"
-print(count_vowels(input_str))  # Output: 6
