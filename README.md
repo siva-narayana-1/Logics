@@ -27,5 +27,6 @@ It covers **String** and **List** based problems with explanations, input/output
 6. Find the majority element in a list  
 
 ---
-##Tools
-VScode
+### Tools
+1. VScode.
+2. Chatgpt for generating logical for practicing.
